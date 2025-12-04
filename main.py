@@ -32,3 +32,14 @@ def menu():
             print("Opción inválida\n")
 
 menu()
+def agregar_estudiante():
+    nombre = input("Nombre del estudiante: ")
+    try:
+        nota = float(input("Nota (0–100): "))
+        if nota < 0 or nota > 100:
+            print("La nota debe estar entre 0 y 100\n")
+            return
+        estudiantes[nombre] = nota
+        print("Estudiante registrado correctamente.\n")
+    except:
+        print("Error: debes introducir un número\n")
